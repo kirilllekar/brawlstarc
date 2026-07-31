@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brawl Arena - Шелли</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas"></canvas>
+        
+        <div id="mainMenu" class="menu">
+            <h1 class="gameTitle">BRAWL ARENA</h1>
+            <div class="shellyAvatar"></div>
+            <div class="trophyCounter">
+                <span class="trophyIcon">🏆</span>
+                <span id="trophyCount">0</span>
+            </div>
+            <button id="playBtn" class="bigButton">ИГРАТЬ</button>
+        </div>
+
+        <div id="modeMenu" class="menu hidden">
+            <h2>ВЫБЕРИ РЕЖИМ</h2>
+            <div class="modeGrid">
+                <div class="modeCard" data-mode="ranked">
+                    <div class="modeIcon">⚔️</div>
+                    <div class="modeName">Рейтинг</div>
+                </div>
+                <div class="modeCard" data-mode="brawlball">
+                    <div class="modeIcon">⚽</div>
+                    <div class="modeName">Броубол</div>
+                </div>
+                <div class="modeCard" data-mode="basketball">
+                    <div class="modeIcon">🏀</div>
+                    <div class="modeName">Баскетбол</div>
+                </div>
+                <div class="modeCard" data-mode="duels">
+                    <div class="modeIcon">🎯</div>
+                    <div class="modeName">Дуэли</div>
+                </div>
+                <div class="modeCard" data-mode="knockout">
+                    <div class="modeIcon">💥</div>
+                    <div class="modeName">Нокаут</div>
+                </div>
+                <div class="modeCard" data-mode="heist">
+                    <div class="modeIcon">💎</div>
+                    <div class="modeName">Ограбление</div>
+                </div>
+                <div class="modeCard" data-mode="crystal">
+                    <div class="modeIcon">💠</div>
+                    <div class="modeName">Кристаллы</div>
+                </div>
+                <div class="modeCard" data-mode="hotzone">
+                    <div class="modeIcon">🔥</div>
+                    <div class="modeName">Горячая зона</div>
+                </div>
+                <div class="modeCard" data-mode="showdown">
+                    <div class="modeIcon">👑</div>
+                    <div class="modeName">Столкновение</div>
+                </div>
+                <div class="modeCard" data-mode="wipeout">
+                    <div class="modeIcon">🗡️</div>
+                    <div class="modeName">Зачистка</div>
+                </div>
+            </div>
+            <button id="backBtn" class="smallButton">НАЗАД</button>
+        </div>
+
+        <div id="gameHUD" class="hidden">
+            <div class="hudTop">
+                <div class="healthBar">
+                    <div class="healthBarRed"></div>
+                    <div class="healthBarYellow"></div>
+                </div>
+            </div>
+            <div class="hudBottom">
+                <div class="superBar">
+                    <div class="superFill"></div>
+                    <div class="superText">СУПЕР</div>
+                </div>
+                <div class="objectiveCounter">
+                    <span id="objectiveIcon">💠</span>
+                    <span id="objectiveCount">0</span>
+                </div>
+            </div>
+            <div class="minimap"></div>
+        </div>
+
+        <div id="resultScreen" class="menu hidden">
+            <h1 id="resultTitle" class="resultTitle">ПОБЕДА!</h1>
+            <div class="trophyReward">+10 🏆</div>
+            <button id="continueBtn" class="bigButton">ДАЛЕЕ</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
